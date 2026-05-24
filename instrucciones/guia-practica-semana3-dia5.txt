@@ -4,7 +4,8 @@ Actividad:
 Cliente, servidor, HTTP, GET, POST y primer servidor con Node.js.
 
 Repositorio:
-Repositorio dispuesto por el docente.
+
+https://github.com/mmgranda/programadores-para-la-paz-semana3-dia5
 
 Importante:
 No debes trabajar directamente en main.
